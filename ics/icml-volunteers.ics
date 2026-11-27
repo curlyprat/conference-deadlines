@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Conference Deadline Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICML Volunteers dates
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:icml-volunteers-vol-opens-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:ICML Volunteers: Opens · for ICML 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nVolunteer shifts at ICML in exchange for a registr
+ ation refund.\nhttps://icml.cc/Conferences/2027/FinancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-volunteers-vol-closes-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:ICML Volunteers: Closes · for ICML 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nVolunteer shifts at ICML i
+ n exchange for a registration refund.\nhttps://icml.cc/Conferences/2027/Fi
+ nancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICML Volunteers: Closes · for ICML 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICML Volunteers: Closes · for ICML 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

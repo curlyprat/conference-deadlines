@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:facct-2027-paper--2026@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:FAccT 2027: paper deadline
@@ -29,12 +29,11 @@ DESCRIPTION:1 day to go: FAccT 2027: paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gary-marsden-travel-awards-fund-round-closes-last-round-for-iui-2027-20
- 26@conference-deadlines
-DTSTAMP:20261116T174756Z
+UID:gary-marsden-travel-awards-fund-round-closes-2026@conference-deadlines
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
-SUMMARY:Gary Marsden Travel Awards: Round closes · last round for IUI 2027
+SUMMARY:Gary Marsden Travel Awards: Round closes
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nSIGCHI travel fund 
  for all SIGCHI conferences · Rolling: rounds close on the 9th of Jan\, Fe
  b\, Mar\, May\, Jul\, Sep\, Nov\nhttps://sigchi.org/resources/gary-marsden
@@ -44,19 +43,17 @@ URL:https://sigchi.org/resources/gary-marsden-travel-awards
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:1 week to go: Gary Marsden Travel Awards: Round closes · last 
- round for IUI 2027
+DESCRIPTION:1 week to go: Gary Marsden Travel Awards: Round closes
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:1 day to go: Gary Marsden Travel Awards: Round closes · last r
- ound for IUI 2027
+DESCRIPTION:1 day to go: Gary Marsden Travel Awards: Round closes
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2027-abs-cycle-2-2026@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:IEEE S&P 2027: Cycle 2 · abstract / registration
@@ -79,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2027-poster-posters-and-demos-2026@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:IUI 2027: Posters & Demos
@@ -102,7 +99,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chi-student-volunteers-vol-lottery-opens-for-chi-2027-2026@conference-d
  eadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:CHI Student Volunteers: Lottery opens · for CHI 2027
@@ -113,7 +110,7 @@ URL:https://chi2027.acm.org/2026/11/07/call-for-svs/
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2027-paper-cycle-2-2026@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:IEEE S&P 2027: Cycle 2 · paper deadline
@@ -136,7 +133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-student-volunteers-vol-opens-for-iui-2027-2026@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:IUI Student Volunteers: Opens · for IUI 2027
@@ -148,7 +145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-27-2026@c
  onference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-27
@@ -160,9 +157,31 @@ URL:https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-prog
  ram/
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-2027-paper-revise-and-resubmit-2026@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:CHI 2027: Revise & resubmit · paper deadline
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Pittsbu
+ rgh\, USA\, May 10–14\, 2027.\nhttps://chi2027.acm.org/
+TRANSP:TRANSPARENT
+LOCATION:Pittsburgh\, USA
+URL:https://chi2027.acm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: CHI 2027: Revise & resubmit · paper deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: CHI 2027: Revise & resubmit · paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-27-2026@
  conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-27
@@ -188,7 +207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iui-student-volunteers-vol-closes-for-iui-2027-2026@conference-deadline
  s
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:IUI Student Volunteers: Closes · for IUI 2027
@@ -209,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:IJCAI 2027: abstract / registration
@@ -231,16 +250,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-abs-cycle-1-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:CCS 2027: Cycle 1 · abstract / registration
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Atlanta\, USA\
- , Oct 11–15\, 2027 · not yet official.
+ , Oct 11–15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -253,11 +273,12 @@ DESCRIPTION:1 day to go: CCS 2027: Cycle 1 · abstract / registration
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gary-marsden-travel-awards-fund-round-closes-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+UID:gary-marsden-travel-awards-fund-round-closes-last-round-for-iui-2027-20
+ 27@conference-deadlines
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:Gary Marsden Travel Awards: Round closes
+SUMMARY:Gary Marsden Travel Awards: Round closes · last round for IUI 2027
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nSIGCHI travel fund 
  for all SIGCHI conferences · Rolling: rounds close on the 9th of Jan\, Fe
  b\, Mar\, May\, Jul\, Sep\, Nov\nhttps://sigchi.org/resources/gary-marsden
@@ -267,17 +288,19 @@ URL:https://sigchi.org/resources/gary-marsden-travel-awards
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:1 week to go: Gary Marsden Travel Awards: Round closes
+DESCRIPTION:1 week to go: Gary Marsden Travel Awards: Round closes · last 
+ round for IUI 2027
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:1 day to go: Gary Marsden Travel Awards: Round closes
+DESCRIPTION:1 day to go: Gary Marsden Travel Awards: Round closes · last r
+ ound for IUI 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dis-2027-abs-papers-and-pictorials-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:DIS 2027: Papers & pictorials · abstract / registration
@@ -301,7 +324,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:IJCAI 2027: paper deadline
@@ -322,17 +345,31 @@ DESCRIPTION:1 day to go: IJCAI 2027: paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iclr-volunteers-vol-opens-for-iclr-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:ICLR Volunteers: Opens · for ICLR 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nVolunteer shifts at ICLR in exchange for a registr
+ ation refund.\nhttps://iclr.cc/Conferences/2026/FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+END:VEVENT
+BEGIN:VEVENT
 UID:ccs-2027-paper-cycle-1-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:CCS 2027: Cycle 1 · paper deadline
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Atlanta\, USA\
- , Oct 11–15\, 2027 · not yet official.
+ , Oct 11–15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -346,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:ICML 2027: abstract / registration
@@ -369,7 +406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dis-2027-paper-papers-and-pictorials-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:DIS 2027: Papers & pictorials · paper deadline
@@ -391,7 +428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-abs-cycle-2-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:USENIX Security 2027: Cycle 2 · abstract / registration
@@ -415,7 +452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:CHI 2027: Posters
@@ -437,7 +474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:ICML 2027: paper deadline
@@ -460,7 +497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-paper-cycle-2-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:USENIX Security 2027: Cycle 2 · paper deadline
@@ -481,9 +518,31 @@ DESCRIPTION:1 day to go: USENIX Security 2027: Cycle 2 · paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:facct-2027-paper-revision-and-rebuttal-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:FAccT 2027: Revision & rebuttal · paper deadline
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Porto\,
+  Portugal\, Jun 21–24\, 2027.\nhttps://facctconference.org/2027/cfp.html
+TRANSP:TRANSPARENT
+LOCATION:Porto\, Portugal
+URL:https://facctconference.org/2027/cfp.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: FAccT 2027: Revision & rebuttal · paper deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: FAccT 2027: Revision & rebuttal · paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-student-volunteers-vol-lottery-closes-for-chi-2027-2027@conference-
  deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:CHI Student Volunteers: Lottery closes · for CHI 2027
@@ -506,8 +565,22 @@ DESCRIPTION:1 day to go: CHI Student Volunteers: Lottery closes · for CHI
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:xgary-marsden-travel-awards-fund-round-closes-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+UID:iclr-financial-assistance-fund-opens-for-iclr-2027-2027@conference-dead
+ lines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:ICLR Financial Assistance: Opens · for ICLR 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nFunding for students and early-career researchers 
+ to attend ICLR.\nhttps://iclr.cc/Conferences/2026/FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+END:VEVENT
+BEGIN:VEVENT
+UID:gary-marsden-travel-awards-fund-round-closes-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Gary Marsden Travel Awards: Round closes
@@ -529,9 +602,35 @@ DESCRIPTION:1 day to go: Gary Marsden Travel Awards: Round closes
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:icml-financial-aid-fund-opens-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:ICML Financial Aid: Opens · for ICML 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nRegistration and hotel support for attending ICML.
+ \nhttps://icml.cc/Conferences/2027/FinancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-volunteers-vol-opens-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:ICML Volunteers: Opens · for ICML 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nVolunteer shifts at ICML in exchange for a registr
+ ation refund.\nhttps://icml.cc/Conferences/2027/FinancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-sandp-2027-rev-cycle-2-round-1-reviews-out-rebuttal-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:IEEE S&P 2027: Cycle 2 · round 1 reviews out (rebuttal)
@@ -543,17 +642,17 @@ URL:https://sp2027.ieee-security.org/cfpapers.html
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-abs-technical-papers-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:SOUPS 2027: Technical Papers · abstract / registration
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conferences/bytopic/security
+  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conferences/bytopic/security
+URL:https://www.usenix.org/conference/soups2027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -568,33 +667,8 @@ DESCRIPTION:1 day to go: SOUPS 2027: Technical Papers · abstract / registr
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dis-2027-poster-provocations-and-works-in-progress-2027@conference-dead
- lines
-DTSTAMP:20261116T174756Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:DIS 2027: Provocations & Works-in-Progress
-DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Stockholm\, Sw
- eden\, Jun 28 – Jul 2\, 2027.\nhttps://dis.acm.org/2027/
-TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-LOCATION:Stockholm\, Sweden
-URL:https://dis.acm.org/2027/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:1 week to go: DIS 2027: Provocations & Works-in-Progress
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:1 day to go: DIS 2027: Provocations & Works-in-Progress
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-2027-rev-posters-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:CHI 2027: Posters · decisions
@@ -605,18 +679,40 @@ LOCATION:Pittsburgh\, USA
 URL:https://chi2027.acm.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:dis-2027-poster-interactivity-and-arts-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:DIS 2027: Interactivity & Arts
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Stockho
+ lm\, Sweden\, Jun 28 – Jul 2\, 2027.\nhttps://dis.acm.org/2027/
+TRANSP:TRANSPARENT
+LOCATION:Stockholm\, Sweden
+URL:https://dis.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: DIS 2027: Interactivity & Arts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: DIS 2027: Interactivity & Arts
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:soups-2027-paper-technical-papers-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:SOUPS 2027: Technical Papers · paper deadline
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conferences/bytopic/security
+  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conferences/bytopic/security
+URL:https://www.usenix.org/conference/soups2027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -630,7 +726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027-rev-round-1-first-stage-rejections-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:ICML 2027: Round 1 first-stage rejections
@@ -642,9 +738,35 @@ LOCATION:Rio de Janeiro\, Brazil
 URL:https://icml.cc/Conferences/2027/CallForPapers
 END:VEVENT
 BEGIN:VEVENT
+UID:iclr-financial-assistance-fund-closes-for-iclr-2027-2027@conference-dea
+ dlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ICLR Financial Assistance: Closes · for ICLR 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nFunding for students and e
+ arly-career researchers to attend ICLR.\nhttps://iclr.cc/Conferences/2026/
+ FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICLR Financial Assistance: Closes · for ICLR 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICLR Financial Assistance: Closes · for ICLR 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-sandp-2027-rev-cycle-2-round-2-final-decisions-2027@conference-dea
  dlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:IEEE S&P 2027: Cycle 2 · round 2 final decisions
@@ -655,9 +777,33 @@ LOCATION:Montréal\, Canada
 URL:https://sp2027.ieee-security.org/cfpapers.html
 END:VEVENT
 BEGIN:VEVENT
+UID:iclr-volunteers-vol-closes-for-iclr-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:ICLR Volunteers: Closes · for ICLR 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nVolunteer shifts at ICLR i
+ n exchange for a registration refund.\nhttps://iclr.cc/Conferences/2026/Fi
+ nancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICLR Volunteers: Closes · for ICLR 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICLR Volunteers: Closes · for ICLR 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:gary-marsden-travel-awards-fund-round-closes-last-round-for-chi-2027-20
  27@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Gary Marsden Travel Awards: Round closes · last round for CHI 2027
@@ -683,20 +829,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-rev-cycle-1-round-1-reviews-out-rebuttal-2027@conference-deadl
  ines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:CCS 2027: Cycle 1 · round 1 reviews out (rebuttal)
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
   date. Confirm on the official call.\nConference: Atlanta\, USA\, Oct 11
- –15\, 2027 · not yet official.
+ –15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:dis-2027-rev-papers-and-pictorials-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:DIS 2027: Papers & pictorials · decisions
@@ -708,7 +855,7 @@ URL:https://dis.acm.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:IEEE S&P 2027: Posters
@@ -732,7 +879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:facct-2027-rev-round-2-final-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:FAccT 2027: Round 2 final decisions
@@ -744,7 +891,7 @@ URL:https://facctconference.org/2027/cfp.html
 END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:UIST 2027: abstract / registration
@@ -767,7 +914,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-student-travel-grant-fund-closes-for-ieee-sandp-2027-2027@co
  nference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:IEEE S&P Student Travel Grant: Closes · for IEEE S&P 2027
@@ -793,7 +940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:UIST 2027: paper deadline
@@ -816,7 +963,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-rev-cycle-2-round-1-reviews-out-rebuttal-2027@conf
  erence-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:USENIX Security 2027: Cycle 2 · round 1 reviews out (rebuttal)
@@ -829,7 +976,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asisandt-2027-paper-papers-panels-and-workshops-2027@conference-deadlin
  es
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:ASIS&T 2027: Papers\, panels & workshops · paper deadline
@@ -855,20 +1002,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-rev-cycle-1-round-2-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:CCS 2027: Cycle 1 · round 2 decisions
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
   date. Confirm on the official call.\nConference: Atlanta\, USA\, Oct 11
- –15\, 2027 · not yet official.
+ –15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-rev-papers-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:IJCAI 2027: Papers · decisions
@@ -880,16 +1028,17 @@ URL:https://2027.ijcai.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:assets-2027-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:ASSETS 2027: paper deadline
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Porto\, Portug
- al.
+ n the 2026 date. Confirm on the official call.\nConference: Tokyo\, Japan\
+ , Oct 24–27\, 2027.\nhttps://assets27.sigaccess.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Porto\, Portugal
+LOCATION:Tokyo\, Japan
+URL:https://assets27.sigaccess.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -903,16 +1052,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-abs-cycle-2-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:CCS 2027: Cycle 2 · abstract / registration
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Atlanta\, USA\
- , Oct 11–15\, 2027 · not yet official.
+ , Oct 11–15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -927,7 +1077,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:facct-financial-support-fund-closes-for-facct-2027-2027@conference-dead
  lines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:FAccT Financial Support: Closes · for FAccT 2027
@@ -952,7 +1102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:facct-student-volunteers-vol-closes-for-facct-2027-2027@conference-dead
  lines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:FAccT Student Volunteers: Closes · for FAccT 2027
@@ -976,16 +1126,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-paper-cycle-2-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:CCS 2027: Cycle 2 · paper deadline
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Atlanta\, USA\
- , Oct 11–15\, 2027 · not yet official.
+ , Oct 11–15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -999,7 +1150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027-rev-round-2-final-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:ICML 2027: Round 2 final decisions
@@ -1013,7 +1164,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2027-abs-main-track-and-position-papers-2027@conference-deadlin
  es
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:NeurIPS 2027: Main track & position papers · abstract / registrati
@@ -1041,7 +1192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2027-paper-main-track-and-position-papers-2027@conference-deadl
  ines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:NeurIPS 2027: Main track & position papers · paper deadline
@@ -1068,7 +1219,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-rev-cycle-2-round-2-final-decisions-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:USENIX Security 2027: Cycle 2 · round 2 final decisions
@@ -1081,7 +1232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gary-marsden-travel-awards-fund-round-closes-last-round-for-dis-2027-20
  27@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Gary Marsden Travel Awards: Round closes · last round for DIS 2027
@@ -1106,7 +1257,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aies-2027-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:AIES 2027: abstract / registration
@@ -1128,8 +1279,55 @@ DESCRIPTION:1 day to go: AIES 2027: abstract / registration
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:icml-financial-aid-fund-closes-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:ICML Financial Aid: Closes · for ICML 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nRegistration and hotel sup
+ port for attending ICML.\nhttps://icml.cc/Conferences/2027/FinancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICML Financial Aid: Closes · for ICML 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICML Financial Aid: Closes · for ICML 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-volunteers-vol-closes-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:ICML Volunteers: Closes · for ICML 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nVolunteer shifts at ICML i
+ n exchange for a registration refund.\nhttps://icml.cc/Conferences/2027/Fi
+ nancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICML Volunteers: Closes · for ICML 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICML Volunteers: Closes · for ICML 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:asisandt-2027-rev-papers-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:ASIS&T 2027: Papers · decisions
@@ -1143,21 +1341,21 @@ URL:https://www.asist.org/am/
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-rev-papers-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:SOUPS 2027: Papers · decisions
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
   date. Confirm on the official call.\nConference: Denver\, USA\, Aug 8–1
- 0\, 2027.\nhttps://www.usenix.org/conferences/bytopic/security
+ 0\, 2027.\nhttps://www.usenix.org/conference/soups2027
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conferences/bytopic/security
+URL:https://www.usenix.org/conference/soups2027
 END:VEVENT
 BEGIN:VEVENT
 UID:aies-2027-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:AIES 2027: paper deadline
@@ -1180,7 +1378,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aies-2027-poster-phd-student-program-poster-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:AIES 2027: PhD Student Program poster
@@ -1204,7 +1402,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-rev-papers-round-1-reviews-out-rebuttal-2027@conference-deadl
  ines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:UIST 2027: Papers · round 1 reviews out (rebuttal)
@@ -1219,7 +1417,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cscw-student-volunteers-vol-closes-for-cscw-2027-2027@conference-deadli
  nes
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:CSCW Student Volunteers: Closes · for CSCW 2027
@@ -1243,19 +1441,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:assets-2027-rev-papers-round-1-reviews-out-rebuttal-2027@conference-dea
  dlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:ASSETS 2027: Papers · round 1 reviews out (rebuttal)
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
-  date. Confirm on the official call.\nConference: Porto\, Portugal.
+  date. Confirm on the official call.\nConference: Tokyo\, Japan\, Oct 24
+ –27\, 2027.\nhttps://assets27.sigaccess.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Porto\, Portugal
+LOCATION:Tokyo\, Japan
+URL:https://assets27.sigaccess.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:asisandt-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:ASIS&T 2027: Posters
@@ -1279,7 +1479,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-abs-cycle-1-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:IEEE S&P 2028: Cycle 1 · abstract / registration
@@ -1301,8 +1501,55 @@ DESCRIPTION:1 day to go: IEEE S&P 2028: Cycle 1 · abstract / registration
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ijcai-travel-grant-fund-closes-for-ijcai-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:IJCAI Travel Grant: Closes · for IJCAI 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nTravel grants for students
+  and junior researchers attending IJCAI.\nhttps://2026.ijcai.org/call-for-
+ grant-applications/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://2026.ijcai.org/call-for-grant-applications/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: IJCAI Travel Grant: Closes · for IJCAI 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: IJCAI Travel Grant: Closes · for IJCAI 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-volunteers-vol-closes-for-ijcai-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:IJCAI Volunteers: Closes · for IJCAI 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nFree student registration 
+ for IJCAI volunteers.\nhttps://2026.ijcai.org/call-for-volunteers/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://2026.ijcai.org/call-for-volunteers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: IJCAI Volunteers: Closes · for IJCAI 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: IJCAI Volunteers: Closes · for IJCAI 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-sandp-2028-paper-cycle-1-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:IEEE S&P 2028: Cycle 1 · paper deadline
@@ -1325,17 +1572,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:SOUPS 2027: Posters
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conferences/bytopic/security
+  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conferences/bytopic/security
+URL:https://www.usenix.org/conference/soups2027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -1350,7 +1597,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uist-student-volunteers-vol-lottery-opens-for-uist-2027-2027@conference
  -deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:UIST Student Volunteers: Lottery opens · for UIST 2027
@@ -1363,42 +1610,46 @@ URL:https://uist.acm.org/2026/cfp
 END:VEVENT
 BEGIN:VEVENT
 UID:assets-2027-rev-papers-round-2-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:ASSETS 2027: Papers · round 2 decisions
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
-  date. Confirm on the official call.\nConference: Porto\, Portugal.
+  date. Confirm on the official call.\nConference: Tokyo\, Japan\, Oct 24
+ –27\, 2027.\nhttps://assets27.sigaccess.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Porto\, Portugal
+LOCATION:Tokyo\, Japan
+URL:https://assets27.sigaccess.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-rev-cycle-2-round-1-reviews-out-rebuttal-2027@conference-deadl
  ines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:CCS 2027: Cycle 2 · round 1 reviews out (rebuttal)
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
   date. Confirm on the official call.\nConference: Atlanta\, USA\, Oct 11
- –15\, 2027 · not yet official.
+ –15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:assets-2027-poster-posters-and-demonstrations-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ASSETS 2027: Posters & Demonstrations
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Porto\, Portug
- al.
+ n the 2026 date. Confirm on the official call.\nConference: Tokyo\, Japan\
+ , Oct 24–27\, 2027.\nhttps://assets27.sigaccess.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Porto\, Portugal
+LOCATION:Tokyo\, Japan
+URL:https://assets27.sigaccess.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -1413,7 +1664,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-student-grant-fund-closes-for-usenix-security-2027-2027
  @conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:USENIX Security Student Grant: Closes · for USENIX Security 2027
@@ -1438,7 +1689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asisandt-2027-rev-posters-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:ASIS&T 2027: Posters · decisions
@@ -1451,9 +1702,8 @@ LOCATION:Vancouver\, Canada
 URL:https://www.asist.org/am/
 END:VEVENT
 BEGIN:VEVENT
-UID:xxgary-marsden-travel-awards-fund-round-closes-2027@conference-deadline
- s
-DTSTAMP:20261116T174756Z
+UID:xgary-marsden-travel-awards-fund-round-closes-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Gary Marsden Travel Awards: Round closes
@@ -1476,7 +1726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-poster-posters-and-demos-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:UIST 2027: Posters & Demos
@@ -1500,7 +1750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:USENIX Security 2027: Posters
@@ -1524,7 +1774,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aies-2027-rev-papers-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:AIES 2027: Papers · decisions
@@ -1537,7 +1787,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:assets-student-volunteers-vol-closes-for-assets-2027-2027@conference-de
  adlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:ASSETS Student Volunteers: Closes · for ASSETS 2027
@@ -1562,21 +1812,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-rev-cycle-2-round-2-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:CCS 2027: Cycle 2 · round 2 decisions
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
   date. Confirm on the official call.\nConference: Atlanta\, USA\, Oct 11
- –15\, 2027 · not yet official.
+ –15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:sigaccess-travel-scholarship-fund-closes-for-assets-2027-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:SIGACCESS Travel Scholarship: Closes · for ASSETS 2027
@@ -1602,7 +1853,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-28-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:AAAI-28: abstract / registration
@@ -1626,7 +1877,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2027-rev-round-1-reviews-out-discussion-2027@conference-deadlin
  es
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:NeurIPS 2027: Round 1 reviews out (discussion)
@@ -1640,16 +1891,17 @@ URL:https://neurips.cc/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-poster-posters-both-cycles-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:CCS 2027: Posters (both cycles)
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Atlanta\, USA\
- , Oct 11–15\, 2027 · not yet official.
+ , Oct 11–15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -1663,7 +1915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-28-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:AAAI-28: paper deadline
@@ -1687,7 +1939,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uist-student-volunteers-vol-lottery-closes-for-uist-2027-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:UIST Student Volunteers: Lottery closes · for UIST 2027
@@ -1712,7 +1964,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-rev-papers-round-2-final-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 SUMMARY:UIST 2027: Papers · round 2 final decisions
@@ -1726,19 +1978,21 @@ URL:https://uist.acm.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:assets-2027-rev-posters-and-demos-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
 SUMMARY:ASSETS 2027: Posters & Demos · decisions
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
-  date. Confirm on the official call.\nConference: Porto\, Portugal.
+  date. Confirm on the official call.\nConference: Tokyo\, Japan\, Oct 24
+ –27\, 2027.\nhttps://assets27.sigaccess.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Porto\, Portugal
+LOCATION:Tokyo\, Japan
+URL:https://assets27.sigaccess.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:IUI 2028: abstract / registration
@@ -1761,7 +2015,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-rev-posters-and-demos-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:UIST 2027: Posters & Demos · decisions
@@ -1775,7 +2029,7 @@ URL:https://uist.acm.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2028-abs-cycle-1-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:USENIX Security 2028: Cycle 1 · abstract / registration
@@ -1800,7 +2054,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-rev-cycle-1-round-1-reviews-out-rebuttal-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:IEEE S&P 2028: Cycle 1 · round 1 reviews out (rebuttal)
@@ -1812,7 +2066,7 @@ LOCATION:Montréal\, Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:IUI 2028: paper deadline
@@ -1835,7 +2089,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2028-paper-cycle-1-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:USENIX Security 2028: Cycle 1 · paper deadline
@@ -1858,7 +2112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-financial-assistance-fund-opens-for-neurips-2027-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:NeurIPS Financial Assistance: Opens · for NeurIPS 2027
@@ -1872,7 +2126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gary-marsden-travel-awards-fund-round-closes-last-round-for-uist-and-cs
  c-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Gary Marsden Travel Awards: Round closes · last round for UIST & C
@@ -1898,16 +2152,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-2028-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:CHI 2028: paper deadline
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Pittsburgh\, U
- SA.
+ n the 2026 date. Confirm on the official call.\nConference: Cape Town\, So
+ uth Africa\, Dates TBA.\nhttps://chi.sigchisteering.hosting2.acm.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Pittsburgh\, USA
+LOCATION:Cape Town\, South Africa
+URL:https://chi.sigchisteering.hosting2.acm.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -1922,7 +2177,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-rev-cycle-1-round-2-final-decisions-2027@conference-dea
  dlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:IEEE S&P 2028: Cycle 1 · round 2 final decisions
@@ -1935,7 +2190,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ccs-student-travel-grant-fund-closes-for-ccs-2027-2027@conference-deadl
  ines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:CCS Student Travel Grant: Closes · for CCS 2027
@@ -1960,7 +2215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iconference-2028-paper-full-and-short-research-papers-2027@conference-d
  eadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:iConference 2028: Full & short research papers · paper deadline
@@ -1985,7 +2240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iconference-2028-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:iConference 2028: Posters
@@ -2008,7 +2263,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2028-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:ICLR 2028: abstract / registration
@@ -2032,7 +2287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-28-rev-round-1-phase-1-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:AAAI-28: Round 1 phase 1 decisions
@@ -2044,7 +2299,7 @@ LOCATION:Montréal\, Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2027-rev-round-2-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:NeurIPS 2027: Round 2 decisions
@@ -2058,7 +2313,7 @@ URL:https://neurips.cc/
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2028-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:ICLR 2028: paper deadline
@@ -2083,7 +2338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-financial-assistance-fund-closes-for-neurips-2027-2027@conferen
  ce-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:NeurIPS Financial Assistance: Closes · for NeurIPS 2027
@@ -2109,7 +2364,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-volunteers-vol-closes-for-neurips-2027-2027@conference-deadline
  s
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:NeurIPS Volunteers: Closes · for NeurIPS 2027
@@ -2134,7 +2389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-28-rev-reviews-out-author-feedback-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 SUMMARY:AAAI-28: Reviews out (author feedback)
@@ -2146,7 +2401,7 @@ LOCATION:Montréal\, Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:facct-2028-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:FAccT 2028: abstract / registration
@@ -2169,7 +2424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-rev-papers-round-1-initial-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:IUI 2028: Papers · round 1 initial decisions
@@ -2181,7 +2436,7 @@ LOCATION:Helsinki\, Finland
 END:VEVENT
 BEGIN:VEVENT
 UID:facct-2028-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:FAccT 2028: paper deadline
@@ -2205,19 +2460,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chi-2028-rev-papers-round-1-reviews-and-revise-and-re-2027@conference-d
  eadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:CHI 2028: Papers · round 1 reviews & revise-and-resubmit decisions
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
-  date. Confirm on the official call.\nConference: Pittsburgh\, USA.
+  date. Confirm on the official call.\nConference: Cape Town\, South Africa
+ \, Dates TBA.\nhttps://chi.sigchisteering.hosting2.acm.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Pittsburgh\, USA
+LOCATION:Cape Town\, South Africa
+URL:https://chi.sigchisteering.hosting2.acm.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2028-rev-round-1-reviews-out-discussion-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:ICLR 2028: Round 1 reviews out (discussion)
@@ -2232,7 +2489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2028-rev-cycle-1-round-1-reviews-out-rebuttal-2027@conf
  erence-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:USENIX Security 2028: Cycle 1 · round 1 reviews out (rebuttal)
@@ -2243,9 +2500,9 @@ STATUS:TENTATIVE
 LOCATION:Denver\, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:xxxgary-marsden-travel-awards-fund-round-closes-2027@conference-deadlin
- es
-DTSTAMP:20261116T174756Z
+UID:xxgary-marsden-travel-awards-fund-round-closes-2027@conference-deadline
+ s
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Gary Marsden Travel Awards: Round closes
@@ -2268,7 +2525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-abs-cycle-2-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:IEEE S&P 2028: Cycle 2 · abstract / registration
@@ -2291,7 +2548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-poster-posters-and-demos-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:IUI 2028: Posters & Demos
@@ -2313,8 +2570,22 @@ DESCRIPTION:1 day to go: IUI 2028: Posters & Demos
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-student-volunteers-vol-lottery-opens-for-chi-2028-2027@conference-d
+ eadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:CHI Student Volunteers: Lottery opens · for CHI 2028
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nLottery on new.chisv.org\; results February 8\, 20
+ 27.\nhttps://chi2027.acm.org/2026/11/07/call-for-svs/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://chi2027.acm.org/2026/11/07/call-for-svs/
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-sandp-2028-paper-cycle-2-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:IEEE S&P 2028: Cycle 2 · paper deadline
@@ -2338,7 +2609,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iconference-2028-rev-papers-and-posters-decisions-2027@conference-deadl
  ines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
 SUMMARY:iConference 2028: Papers & posters · decisions
@@ -2351,7 +2622,7 @@ LOCATION:Wellington\, New Zealand
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-rev-papers-round-2-final-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:IUI 2028: Papers · round 2 final decisions
@@ -2362,9 +2633,22 @@ STATUS:TENTATIVE
 LOCATION:Helsinki\, Finland
 END:VEVENT
 BEGIN:VEVENT
+UID:iui-student-volunteers-vol-opens-for-iui-2028-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:IUI Student Volunteers: Opens · for IUI 2028
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nStudent volunteer call for IUI.\nhttps://iui.acm.o
+ rg/2027/call-for-student-volunteers/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iui.acm.org/2027/call-for-student-volunteers/
+END:VEVENT
+BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-28-2027@c
  onference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-28
@@ -2379,7 +2663,7 @@ URL:https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-prog
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-28-rev-round-2-final-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:AAAI-28: Round 2 final decisions
@@ -2390,9 +2674,33 @@ STATUS:TENTATIVE
 LOCATION:Montréal\, Canada
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-2028-paper-revise-and-resubmit-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:CHI 2028: Revise & resubmit · paper deadline
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nConference: Cape Town\, So
+ uth Africa\, Dates TBA.\nhttps://chi.sigchisteering.hosting2.acm.org/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+LOCATION:Cape Town\, South Africa
+URL:https://chi.sigchisteering.hosting2.acm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: CHI 2028: Revise & resubmit · paper deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: CHI 2028: Revise & resubmit · paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:usenix-security-2028-rev-cycle-1-round-2-final-decisions-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
 SUMMARY:USENIX Security 2028: Cycle 1 · round 2 final decisions
@@ -2405,7 +2713,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-28-2027@
  conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-28
@@ -2432,7 +2740,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-rev-posters-and-demos-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 SUMMARY:IUI 2028: Posters & Demos · decisions
@@ -2444,7 +2752,7 @@ LOCATION:Helsinki\, Finland
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2028-rev-round-2-final-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
 SUMMARY:ICLR 2028: Round 2 final decisions
@@ -2457,21 +2765,47 @@ LOCATION:California\, USA
 URL:https://iclr.cc/
 END:VEVENT
 BEGIN:VEVENT
+UID:iui-student-volunteers-vol-closes-for-iui-2028-2027@conference-deadline
+ s
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:IUI Student Volunteers: Closes · for IUI 2028
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nStudent volunteer call for
+  IUI.\nhttps://iui.acm.org/2027/call-for-student-volunteers/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iui.acm.org/2027/call-for-student-volunteers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: IUI Student Volunteers: Closes · for IUI 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: IUI Student Volunteers: Closes · for IUI 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-2028-rev-papers-round-2-final-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271218
 SUMMARY:CHI 2028: Papers · round 2 final decisions
 DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
-  date. Confirm on the official call.\nConference: Pittsburgh\, USA.
+  date. Confirm on the official call.\nConference: Cape Town\, South Africa
+ \, Dates TBA.\nhttps://chi.sigchisteering.hosting2.acm.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Pittsburgh\, USA
+LOCATION:Cape Town\, South Africa
+URL:https://chi.sigchisteering.hosting2.acm.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:facct-2028-rev-round-1-reviews-and-first-decisions-2027@conference-dead
  lines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271222
 DTEND;VALUE=DATE:20271223
 SUMMARY:FAccT 2028: Round 1 reviews & first decisions

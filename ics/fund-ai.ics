@@ -7,9 +7,62 @@ X-WR-CALNAME:Conference deadlines (filtered)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:iclr-financial-assistance-fund-opens-for-iclr-2027-2027@conference-dead
+ lines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:ICLR Financial Assistance: Opens · for ICLR 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nFunding for students and early-career researchers 
+ to attend ICLR.\nhttps://iclr.cc/Conferences/2026/FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-financial-aid-fund-opens-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:ICML Financial Aid: Opens · for ICML 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nRegistration and hotel support for attending ICML.
+ \nhttps://icml.cc/Conferences/2027/FinancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+END:VEVENT
+BEGIN:VEVENT
+UID:iclr-financial-assistance-fund-closes-for-iclr-2027-2027@conference-dea
+ dlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ICLR Financial Assistance: Closes · for ICLR 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nFunding for students and e
+ arly-career researchers to attend ICLR.\nhttps://iclr.cc/Conferences/2026/
+ FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICLR Financial Assistance: Closes · for ICLR 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICLR Financial Assistance: Closes · for ICLR 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:facct-financial-support-fund-closes-for-facct-2027-2027@conference-dead
  lines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:FAccT Financial Support: Closes · for FAccT 2027
@@ -32,9 +85,56 @@ DESCRIPTION:1 day to go: FAccT Financial Support: Closes · for FAccT 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:icml-financial-aid-fund-closes-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:ICML Financial Aid: Closes · for ICML 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nRegistration and hotel sup
+ port for attending ICML.\nhttps://icml.cc/Conferences/2027/FinancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICML Financial Aid: Closes · for ICML 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICML Financial Aid: Closes · for ICML 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-travel-grant-fund-closes-for-ijcai-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:IJCAI Travel Grant: Closes · for IJCAI 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nTravel grants for students
+  and junior researchers attending IJCAI.\nhttps://2026.ijcai.org/call-for-
+ grant-applications/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://2026.ijcai.org/call-for-grant-applications/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: IJCAI Travel Grant: Closes · for IJCAI 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: IJCAI Travel Grant: Closes · for IJCAI 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:neurips-financial-assistance-fund-opens-for-neurips-2027-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:NeurIPS Financial Assistance: Opens · for NeurIPS 2027
@@ -48,7 +148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-financial-assistance-fund-closes-for-neurips-2027-2027@conferen
  ce-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:NeurIPS Financial Assistance: Closes · for NeurIPS 2027

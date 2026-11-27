@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:chi-student-volunteers-vol-lottery-opens-for-chi-2027-2026@conference-d
  eadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:CHI Student Volunteers: Lottery opens · for CHI 2027
@@ -20,7 +20,7 @@ URL:https://chi2027.acm.org/2026/11/07/call-for-svs/
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-student-volunteers-vol-opens-for-iui-2027-2026@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:IUI Student Volunteers: Opens · for IUI 2027
@@ -32,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-27-2026@c
  onference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-27
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-27-2026@
  conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-27
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iui-student-volunteers-vol-closes-for-iui-2027-2026@conference-deadline
  s
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:IUI Student Volunteers: Closes · for IUI 2027
@@ -92,9 +92,22 @@ DESCRIPTION:1 day to go: IUI Student Volunteers: Closes · for IUI 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iclr-volunteers-vol-opens-for-iclr-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:ICLR Volunteers: Opens · for ICLR 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nVolunteer shifts at ICLR in exchange for a registr
+ ation refund.\nhttps://iclr.cc/Conferences/2026/FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-student-volunteers-vol-lottery-closes-for-chi-2027-2027@conference-
  deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:CHI Student Volunteers: Lottery closes · for CHI 2027
@@ -117,9 +130,46 @@ DESCRIPTION:1 day to go: CHI Student Volunteers: Lottery closes · for CHI
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:icml-volunteers-vol-opens-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:ICML Volunteers: Opens · for ICML 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nVolunteer shifts at ICML in exchange for a registr
+ ation refund.\nhttps://icml.cc/Conferences/2027/FinancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+END:VEVENT
+BEGIN:VEVENT
+UID:iclr-volunteers-vol-closes-for-iclr-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:ICLR Volunteers: Closes · for ICLR 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nVolunteer shifts at ICLR i
+ n exchange for a registration refund.\nhttps://iclr.cc/Conferences/2026/Fi
+ nancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICLR Volunteers: Closes · for ICLR 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICLR Volunteers: Closes · for ICLR 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:facct-student-volunteers-vol-closes-for-facct-2027-2027@conference-dead
  lines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:FAccT Student Volunteers: Closes · for FAccT 2027
@@ -142,9 +192,33 @@ DESCRIPTION:1 day to go: FAccT Student Volunteers: Closes · for FAccT 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:icml-volunteers-vol-closes-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:ICML Volunteers: Closes · for ICML 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nVolunteer shifts at ICML i
+ n exchange for a registration refund.\nhttps://icml.cc/Conferences/2027/Fi
+ nancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICML Volunteers: Closes · for ICML 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICML Volunteers: Closes · for ICML 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cscw-student-volunteers-vol-closes-for-cscw-2027-2027@conference-deadli
  nes
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:CSCW Student Volunteers: Closes · for CSCW 2027
@@ -166,9 +240,32 @@ DESCRIPTION:1 day to go: CSCW Student Volunteers: Closes · for CSCW 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ijcai-volunteers-vol-closes-for-ijcai-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:IJCAI Volunteers: Closes · for IJCAI 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nFree student registration 
+ for IJCAI volunteers.\nhttps://2026.ijcai.org/call-for-volunteers/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://2026.ijcai.org/call-for-volunteers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: IJCAI Volunteers: Closes · for IJCAI 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: IJCAI Volunteers: Closes · for IJCAI 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:uist-student-volunteers-vol-lottery-opens-for-uist-2027-2027@conference
  -deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:UIST Student Volunteers: Lottery opens · for UIST 2027
@@ -182,7 +279,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:assets-student-volunteers-vol-closes-for-assets-2027-2027@conference-de
  adlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:ASSETS Student Volunteers: Closes · for ASSETS 2027
@@ -208,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uist-student-volunteers-vol-lottery-closes-for-uist-2027-2027@conferenc
  e-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:UIST Student Volunteers: Lottery closes · for UIST 2027
@@ -234,7 +331,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-volunteers-vol-closes-for-neurips-2027-2027@conference-deadline
  s
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:NeurIPS Volunteers: Closes · for NeurIPS 2027
@@ -258,9 +355,36 @@ DESCRIPTION:1 day to go: NeurIPS Volunteers: Closes · for NeurIPS 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-student-volunteers-vol-lottery-opens-for-chi-2028-2027@conference-d
+ eadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:CHI Student Volunteers: Lottery opens · for CHI 2028
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nLottery on new.chisv.org\; results February 8\, 20
+ 27.\nhttps://chi2027.acm.org/2026/11/07/call-for-svs/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://chi2027.acm.org/2026/11/07/call-for-svs/
+END:VEVENT
+BEGIN:VEVENT
+UID:iui-student-volunteers-vol-opens-for-iui-2028-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:IUI Student Volunteers: Opens · for IUI 2028
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nStudent volunteer call for IUI.\nhttps://iui.acm.o
+ rg/2027/call-for-student-volunteers/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iui.acm.org/2027/call-for-student-volunteers/
+END:VEVENT
+BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-28-2027@c
  onference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-28
@@ -276,7 +400,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-28-2027@
  conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-28
@@ -299,6 +423,30 @@ ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:1 day to go: AAAI Student Scholar & Volunteer Program: Closes 
  · for AAAI-28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iui-student-volunteers-vol-closes-for-iui-2028-2027@conference-deadline
+ s
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:IUI Student Volunteers: Closes · for IUI 2028
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nStudent volunteer call for
+  IUI.\nhttps://iui.acm.org/2027/call-for-student-volunteers/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iui.acm.org/2027/call-for-student-volunteers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: IUI Student Volunteers: Closes · for IUI 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: IUI Student Volunteers: Closes · for IUI 2028
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -7,8 +7,30 @@ X-WR-CALNAME:Conference deadlines (filtered)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:chi-2027-paper-revise-and-resubmit-2026@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:CHI 2027: Revise & resubmit · paper deadline
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Pittsbu
+ rgh\, USA\, May 10–14\, 2027.\nhttps://chi2027.acm.org/
+TRANSP:TRANSPARENT
+LOCATION:Pittsburgh\, USA
+URL:https://chi2027.acm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: CHI 2027: Revise & resubmit · paper deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: CHI 2027: Revise & resubmit · paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dis-2027-abs-papers-and-pictorials-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:DIS 2027: Papers & pictorials · abstract / registration
@@ -32,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dis-2027-paper-papers-and-pictorials-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:DIS 2027: Papers & pictorials · paper deadline
@@ -54,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:UIST 2027: abstract / registration
@@ -76,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:UIST 2027: paper deadline
@@ -98,16 +120,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:assets-2027-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:ASSETS 2027: paper deadline
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Porto\, Portug
- al.
+ n the 2026 date. Confirm on the official call.\nConference: Tokyo\, Japan\
+ , Oct 24–27\, 2027.\nhttps://assets27.sigaccess.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Porto\, Portugal
+LOCATION:Tokyo\, Japan
+URL:https://assets27.sigaccess.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -121,7 +144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-abs--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:IUI 2028: abstract / registration
@@ -144,7 +167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:IUI 2028: paper deadline
@@ -167,16 +190,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-2028-paper--2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:CHI 2028: paper deadline
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Pittsburgh\, U
- SA.
+ n the 2026 date. Confirm on the official call.\nConference: Cape Town\, So
+ uth Africa\, Dates TBA.\nhttps://chi.sigchisteering.hosting2.acm.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Pittsburgh\, USA
+LOCATION:Cape Town\, South Africa
+URL:https://chi.sigchisteering.hosting2.acm.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -186,6 +210,30 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:1 day to go: CHI 2028: paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-2028-paper-revise-and-resubmit-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:CHI 2028: Revise & resubmit · paper deadline
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nConference: Cape Town\, So
+ uth Africa\, Dates TBA.\nhttps://chi.sigchisteering.hosting2.acm.org/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+LOCATION:Cape Town\, South Africa
+URL:https://chi.sigchisteering.hosting2.acm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: CHI 2028: Revise & resubmit · paper deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: CHI 2028: Revise & resubmit · paper deadline
 END:VALARM
 END:VEVENT
 END:VCALENDAR

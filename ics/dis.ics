@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dis-2027-abs-papers-and-pictorials-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:DIS 2027: Papers & pictorials · abstract / registration
@@ -32,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dis-2027-paper-papers-and-pictorials-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:DIS 2027: Papers & pictorials · paper deadline
@@ -53,33 +53,30 @@ DESCRIPTION:1 day to go: DIS 2027: Papers & pictorials · paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dis-2027-poster-provocations-and-works-in-progress-2027@conference-dead
- lines
-DTSTAMP:20261116T174756Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:DIS 2027: Provocations & Works-in-Progress
-DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Stockholm\, Sw
- eden\, Jun 28 – Jul 2\, 2027.\nhttps://dis.acm.org/2027/
+UID:dis-2027-poster-interactivity-and-arts-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:DIS 2027: Interactivity & Arts
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Stockho
+ lm\, Sweden\, Jun 28 – Jul 2\, 2027.\nhttps://dis.acm.org/2027/
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 LOCATION:Stockholm\, Sweden
 URL:https://dis.acm.org/2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:1 week to go: DIS 2027: Provocations & Works-in-Progress
+DESCRIPTION:1 week to go: DIS 2027: Interactivity & Arts
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:1 day to go: DIS 2027: Provocations & Works-in-Progress
+DESCRIPTION:1 day to go: DIS 2027: Interactivity & Arts
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dis-2027-rev-papers-and-pictorials-decisions-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:DIS 2027: Papers & pictorials · decisions

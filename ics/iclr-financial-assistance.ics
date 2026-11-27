@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Conference Deadline Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICLR Financial Assistance dates
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iclr-financial-assistance-fund-opens-for-iclr-2027-2027@conference-dead
+ lines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:ICLR Financial Assistance: Opens · for ICLR 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nFunding for students and early-career researchers 
+ to attend ICLR.\nhttps://iclr.cc/Conferences/2026/FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+END:VEVENT
+BEGIN:VEVENT
+UID:iclr-financial-assistance-fund-closes-for-iclr-2027-2027@conference-dea
+ dlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ICLR Financial Assistance: Closes · for ICLR 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nFunding for students and e
+ arly-career researchers to attend ICLR.\nhttps://iclr.cc/Conferences/2026/
+ FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICLR Financial Assistance: Closes · for ICLR 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICLR Financial Assistance: Closes · for ICLR 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:chi-student-volunteers-vol-lottery-opens-for-chi-2027-2026@conference-d
  eadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:CHI Student Volunteers: Lottery opens · for CHI 2027
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chi-student-volunteers-vol-lottery-closes-for-chi-2027-2027@conference-
  deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:CHI Student Volunteers: Lottery closes · for CHI 2027
@@ -42,5 +42,19 @@ TRIGGER:-P1D
 DESCRIPTION:1 day to go: CHI Student Volunteers: Lottery closes · for CHI 
  2027
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-student-volunteers-vol-lottery-opens-for-chi-2028-2027@conference-d
+ eadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:CHI Student Volunteers: Lottery opens · for CHI 2028
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nLottery on new.chisv.org\; results February 8\, 20
+ 27.\nhttps://chi2027.acm.org/2026/11/07/call-for-svs/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://chi2027.acm.org/2026/11/07/call-for-svs/
 END:VEVENT
 END:VCALENDAR

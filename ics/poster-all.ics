@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:iui-2027-poster-posters-and-demos-2026@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:IUI 2027: Posters & Demos
@@ -30,7 +30,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:CHI 2027: Posters
@@ -51,33 +51,30 @@ DESCRIPTION:1 day to go: CHI 2027: Posters
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dis-2027-poster-provocations-and-works-in-progress-2027@conference-dead
- lines
-DTSTAMP:20261116T174756Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:DIS 2027: Provocations & Works-in-Progress
-DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Stockholm\, Sw
- eden\, Jun 28 – Jul 2\, 2027.\nhttps://dis.acm.org/2027/
+UID:dis-2027-poster-interactivity-and-arts-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:DIS 2027: Interactivity & Arts
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Stockho
+ lm\, Sweden\, Jun 28 – Jul 2\, 2027.\nhttps://dis.acm.org/2027/
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 LOCATION:Stockholm\, Sweden
 URL:https://dis.acm.org/2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:1 week to go: DIS 2027: Provocations & Works-in-Progress
+DESCRIPTION:1 week to go: DIS 2027: Interactivity & Arts
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:1 day to go: DIS 2027: Provocations & Works-in-Progress
+DESCRIPTION:1 day to go: DIS 2027: Interactivity & Arts
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:IEEE S&P 2027: Posters
@@ -101,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aies-2027-poster-phd-student-program-poster-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:AIES 2027: PhD Student Program poster
@@ -124,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asisandt-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:ASIS&T 2027: Posters
@@ -148,17 +145,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:SOUPS 2027: Posters
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conferences/bytopic/security
+  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conferences/bytopic/security
+URL:https://www.usenix.org/conference/soups2027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -172,16 +169,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:assets-2027-poster-posters-and-demonstrations-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ASSETS 2027: Posters & Demonstrations
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Porto\, Portug
- al.
+ n the 2026 date. Confirm on the official call.\nConference: Tokyo\, Japan\
+ , Oct 24–27\, 2027.\nhttps://assets27.sigaccess.org/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
-LOCATION:Porto\, Portugal
+LOCATION:Tokyo\, Japan
+URL:https://assets27.sigaccess.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -195,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uist-2027-poster-posters-and-demos-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:UIST 2027: Posters & Demos
@@ -219,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:USENIX Security 2027: Posters
@@ -243,16 +241,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-poster-posters-both-cycles-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:CCS 2027: Posters (both cycles)
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Atlanta\, USA\
- , Oct 11–15\, 2027 · not yet official.
+ , Oct 11–15\, 2027.\nhttps://www.sigsac.org/ccs/CCS2027/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -266,7 +265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iconference-2028-poster-posters-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:iConference 2028: Posters
@@ -289,7 +288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-2028-poster-posters-and-demos-2027@conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:IUI 2028: Posters & Demos

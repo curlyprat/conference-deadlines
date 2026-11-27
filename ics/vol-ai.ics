@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-27-2026@c
  onference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-27
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-27-2026@
  conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-27
@@ -47,9 +47,59 @@ DESCRIPTION:1 day to go: AAAI Student Scholar & Volunteer Program: Closes
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iclr-volunteers-vol-opens-for-iclr-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:ICLR Volunteers: Opens · for ICLR 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nVolunteer shifts at ICLR in exchange for a registr
+ ation refund.\nhttps://iclr.cc/Conferences/2026/FinancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-volunteers-vol-opens-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:ICML Volunteers: Opens · for ICML 2027
+DESCRIPTION:Applications open.\nPlaceholder based on the 2026 date. Confirm
+  on the official call.\nVolunteer shifts at ICML in exchange for a registr
+ ation refund.\nhttps://icml.cc/Conferences/2027/FinancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+END:VEVENT
+BEGIN:VEVENT
+UID:iclr-volunteers-vol-closes-for-iclr-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:ICLR Volunteers: Closes · for ICLR 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nVolunteer shifts at ICLR i
+ n exchange for a registration refund.\nhttps://iclr.cc/Conferences/2026/Fi
+ nancialAssistance
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://iclr.cc/Conferences/2026/FinancialAssistance
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICLR Volunteers: Closes · for ICLR 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICLR Volunteers: Closes · for ICLR 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:facct-student-volunteers-vol-closes-for-facct-2027-2027@conference-dead
  lines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:FAccT Student Volunteers: Closes · for FAccT 2027
@@ -72,9 +122,56 @@ DESCRIPTION:1 day to go: FAccT Student Volunteers: Closes · for FAccT 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:icml-volunteers-vol-closes-for-icml-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:ICML Volunteers: Closes · for ICML 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nVolunteer shifts at ICML i
+ n exchange for a registration refund.\nhttps://icml.cc/Conferences/2027/Fi
+ nancialAid
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://icml.cc/Conferences/2027/FinancialAid
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: ICML Volunteers: Closes · for ICML 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: ICML Volunteers: Closes · for ICML 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-volunteers-vol-closes-for-ijcai-2027-2027@conference-deadlines
+DTSTAMP:20261127T022725Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:IJCAI Volunteers: Closes · for IJCAI 2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
+ n the 2026 date. Confirm on the official call.\nFree student registration 
+ for IJCAI volunteers.\nhttps://2026.ijcai.org/call-for-volunteers/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://2026.ijcai.org/call-for-volunteers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:1 week to go: IJCAI Volunteers: Closes · for IJCAI 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:1 day to go: IJCAI Volunteers: Closes · for IJCAI 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:neurips-volunteers-vol-closes-for-neurips-2027-2027@conference-deadline
  s
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:NeurIPS Volunteers: Closes · for NeurIPS 2027
@@ -100,7 +197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-28-2027@c
  onference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-28
@@ -116,7 +213,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-28-2027@
  conference-deadlines
-DTSTAMP:20261116T174756Z
+DTSTAMP:20261127T022725Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-28
