@@ -595,8 +595,6 @@ h1 {
 // type: abs | paper | poster | vol     status: c = confirmed for this cycle, p = placeholder from the 2026 date
 const RAW = [
   // ---------- Security & privacy ----------
-  ["2026-11-10", "IEEE S&P 2027", "Cycle 2", "abs", "c", "sec"],
-  ["2026-11-17", "IEEE S&P 2027", "Cycle 2", "paper", "c", "sec"],
   ["2027-03-20", "IEEE S&P 2027", "Posters", "poster", "p", "sec"],
   ["2027-04-02", "IEEE S&P Student Travel Grant", "Closes · for IEEE S&P 2027", "fund", "p", "sec"],
   ["2027-06-04", "IEEE S&P 2028", "Cycle 1", "abs", "p", "sec"],
@@ -625,7 +623,6 @@ const RAW = [
   // ---------- HCI ----------
   ["2026-12-03", "CHI 2027", "Revise & resubmit", "paper", "c", "hci", "https://chi2027.acm.org/", "For papers invited to revise and resubmit; notifications December 17, 2026."],
   ["2027-01-21", "CHI 2027", "Posters", "poster", "c", "hci", "https://chi2027.acm.org/", "Interactive Demos, Student Research Competition and Dissertation Research Roundtable are due the same day."],
-  ["2026-11-12", "CHI Student Volunteers", "Lottery opens · for CHI 2027", "vol", "c", "hci"],
   ["2027-02-01", "CHI Student Volunteers", "Lottery closes · for CHI 2027", "vol", "c", "hci"],
   ["2027-09-10", "CHI 2028", "", "paper", "p", "hci"],
   ["2027-12-03", "CHI 2028", "Revise & resubmit", "paper", "p", "hci"],
@@ -635,8 +632,6 @@ const RAW = [
   ["2027-01-18", "DIS 2027", "Papers & pictorials", "paper", "c", "hci", "https://dis.acm.org/2027/call-for-papers/"],
   ["2027-02-19", "DIS 2027", "Interactivity & Arts", "poster", "c", "hci", "https://dis.acm.org/2027/interactivity-arts/", "Demos, artworks & installations; notifications March 19, 2027."],
 
-  ["2026-11-10", "IUI 2027", "Posters & Demos", "poster", "c", "hci"],
-  ["2026-11-23", "IUI Student Volunteers", "Opens · for IUI 2027", "vol", "c", "hci"],
   ["2026-12-16", "IUI Student Volunteers", "Closes · for IUI 2027", "vol", "c", "hci", null, "Notifications December 31, 2026."],
   ["2027-08-13", "IUI 2028", "", "abs", "p", "hci"],
   ["2027-08-20", "IUI 2028", "", "paper", "p", "hci"],
@@ -659,7 +654,6 @@ const RAW = [
 
   // GMTA = SIGCHI Gary Marsden Travel Awards: rolling, rounds close on the 9th of Jan, Feb, Mar, May, Jul, Sep, Nov.
   // Apply to a round more than one month before your conference starts.
-  ["2026-11-09", "Gary Marsden Travel Awards", "Round closes", "fund", "c", "hci", "https://iui.acm.org/2027/travel-funding/", "Recommended round for IUI 2027; also fits CHI, DIS, UIST & CSCW 2027."],
   ["2027-01-09", "Gary Marsden Travel Awards", "Round closes · last round for IUI 2027", "fund", "c", "hci", "https://iui.acm.org/2027/travel-funding/", "Also fits CHI, DIS, UIST & CSCW 2027."],
   ["2027-02-09", "Gary Marsden Travel Awards", "Round closes", "fund", "c", "hci", null, "Fits CHI, DIS, UIST & CSCW 2027."],
   ["2027-03-09", "Gary Marsden Travel Awards", "Round closes · last round for CHI 2027", "fund", "c", "hci", null, "Also fits DIS, UIST & CSCW 2027."],
@@ -675,7 +669,6 @@ const RAW = [
   ["2027-09-15", "iConference 2028", "Posters", "poster", "p", "info"],
 
   // ---------- AI & ML ----------
-  ["2026-11-03", "FAccT 2027", "", "paper", "c", "ai"],
   ["2027-01-28", "FAccT 2027", "Revision & rebuttal", "paper", "c", "ai", "https://facctconference.org/2027/cfp.html", "For papers that received a revise decision on December 22, 2026."],
   ["2027-04-27", "FAccT Student Volunteers", "Closes · for FAccT 2027", "vol", "p", "ai"],
   ["2027-04-27", "FAccT Financial Support", "Closes · for FAccT 2027", "fund", "p", "ai"],
@@ -707,8 +700,7 @@ const RAW = [
   ["2027-02-05", "ICLR Financial Assistance", "Opens · for ICLR 2027", "fund", "p", "ai"],
   ["2027-03-01", "ICLR Financial Assistance", "Closes · for ICLR 2027", "fund", "p", "ai"],
 
-  ["2026-11-30", "AAAI Student Scholar & Volunteer Program", "Opens · for AAAI-27", "vol", "c", "ai"],
-  ["2026-12-04", "AAAI Student Scholar & Volunteer Program", "Closes · for AAAI-27", "vol", "c", "ai"],
+  ["2026-12-04", "AAAI Student Scholar & Volunteer Program", "Closes · for AAAI-27", "vol", "c", "ai", null, "Closes 11:59 pm Eastern Time (not AoE)."],
   ["2027-07-21", "AAAI-28", "", "abs", "p", "ai"],
   ["2027-07-28", "AAAI-28", "", "paper", "p", "ai"],
   ["2027-11-30", "AAAI Student Scholar & Volunteer Program", "Opens · for AAAI-28", "vol", "p", "ai"],
@@ -792,7 +784,7 @@ const VENUES = {
   "CHI 2028": { loc: "Cape Town, South Africa", dates: "Dates TBA" },
   "DIS 2027": { loc: "Stockholm, Sweden", dates: "Jun 28 – Jul 2, 2027" },
   "DIS 2028": { loc: "Banff, Canada", dates: "Jun 3–8, 2028", field: "hci" },
-  "IUI 2027": { loc: "Helsinki, Finland", dates: "Feb 8–11, 2027" },
+  "IUI 2027": { loc: "Helsinki, Finland", dates: "Feb 8–11, 2027", field: "hci" },
   "IUI 2028": { loc: "Helsinki, Finland", prev: true },
   "UIST 2027": { loc: "Vienna, Austria", dates: "Oct 26–29, 2027" },
   "ASSETS 2027": { loc: "Tokyo, Japan", dates: "Oct 24–27, 2027" },
@@ -891,7 +883,7 @@ const FIELD_NAME = { sec: "Security", hci: "HCI", info: "Information science", a
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const SHORT = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const WD = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
-const START = { y: 2026, m: 10 }, MONTH_COUNT = 14;   // Nov 2026 – Dec 2027
+const START = { y: 2026, m: 11 }, MONTH_COUNT = 13;   // Dec 2026 – Dec 2027
 const now = new Date();
 const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 const reduceMotion = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1150,7 +1142,10 @@ function renderNext() {
 function monthList() {
   const out = [];
   for (let i = 0; i < MONTH_COUNT; i++) out.push({ y: START.y + Math.floor((START.m + i) / 12), m: (START.m + i) % 12 });
-  return out;
+  // hide months that have already passed (keep the current month)
+  const cur = today.getFullYear() * 12 + today.getMonth();
+  const shown = out.filter(({ y, m }) => y * 12 + m >= cur);
+  return shown.length ? shown : out.slice(-1);
 }
 
 function dayStyle(evs) {
@@ -1244,7 +1239,7 @@ function renderView() {
     const inMonth = ev.filter(e => e.y === y && e.m === m);
     const n = inMonth.filter(e => e.type !== "rev").length || inMonth.length;
     const cur = y === today.getFullYear() && m === today.getMonth();
-    return `<button type="button" data-jump="m-${y}-${m + 1}">${cur ? '<i class="cur" aria-hidden="true"></i>' : ""}${SHORT[m]}${y !== START.y || m === START.m ? " ’" + String(y).slice(2) : ""} <span class="n">${n}</span></button>`;
+    return `<button type="button" data-jump="m-${y}-${m + 1}">${cur ? '<i class="cur" aria-hidden="true"></i>' : ""}${SHORT[m]}${y !== months[0].y || m === months[0].m ? " ’" + String(y).slice(2) : ""} <span class="n">${n}</span></button>`;
   }).join("");
 }
 

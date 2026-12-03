@@ -7,20 +7,9 @@ X-WR-CALNAME:IUI Student Volunteers dates
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:iui-student-volunteers-vol-opens-for-iui-2027-2026@conference-deadlines
-DTSTAMP:20261127T022725Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:IUI Student Volunteers: Opens · for IUI 2027
-DESCRIPTION:Applications open.\nStudent volunteer call for IUI.\nhttps://iu
- i.acm.org/2027/call-for-student-volunteers/
-TRANSP:TRANSPARENT
-URL:https://iui.acm.org/2027/call-for-student-volunteers/
-END:VEVENT
-BEGIN:VEVENT
 UID:iui-student-volunteers-vol-closes-for-iui-2027-2026@conference-deadline
  s
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:IUI Student Volunteers: Closes · for IUI 2027
@@ -41,7 +30,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iui-student-volunteers-vol-opens-for-iui-2028-2027@conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:IUI Student Volunteers: Opens · for IUI 2028
@@ -55,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iui-student-volunteers-vol-closes-for-iui-2028-2027@conference-deadline
  s
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
 SUMMARY:IUI Student Volunteers: Closes · for IUI 2028

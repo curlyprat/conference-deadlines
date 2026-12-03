@@ -7,23 +7,9 @@ X-WR-CALNAME:AAAI Student Scholar & Volunteer Program dates
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-27-2026@c
- onference-deadlines
-DTSTAMP:20261127T022725Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-27
-DESCRIPTION:Applications open.\nComplimentary registration for student volu
- nteers at AAAI.\nhttps://aaai.org/conference/aaai/aaai-27/student-scholar-
- volunteer-program/
-TRANSP:TRANSPARENT
-URL:https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-prog
- ram/
-END:VEVENT
-BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-27-2026@
  conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-27
@@ -49,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-28-2027@c
  onference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-28
@@ -65,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-28-2027@
  conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-28

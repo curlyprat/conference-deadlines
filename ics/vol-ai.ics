@@ -7,23 +7,9 @@ X-WR-CALNAME:Conference deadlines (filtered)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-27-2026@c
- onference-deadlines
-DTSTAMP:20261127T022725Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-27
-DESCRIPTION:Applications open.\nComplimentary registration for student volu
- nteers at AAAI.\nhttps://aaai.org/conference/aaai/aaai-27/student-scholar-
- volunteer-program/
-TRANSP:TRANSPARENT
-URL:https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-prog
- ram/
-END:VEVENT
-BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-27-2026@
  conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-27
@@ -48,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-volunteers-vol-opens-for-iclr-2027-2027@conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:ICLR Volunteers: Opens · for ICLR 2027
@@ -61,7 +47,7 @@ URL:https://iclr.cc/Conferences/2026/FinancialAssistance
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-volunteers-vol-opens-for-icml-2027-2027@conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:ICML Volunteers: Opens · for ICML 2027
@@ -74,7 +60,7 @@ URL:https://icml.cc/Conferences/2027/FinancialAid
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-volunteers-vol-closes-for-iclr-2027-2027@conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:ICLR Volunteers: Closes · for ICLR 2027
@@ -99,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:facct-student-volunteers-vol-closes-for-facct-2027-2027@conference-dead
  lines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:FAccT Student Volunteers: Closes · for FAccT 2027
@@ -123,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-volunteers-vol-closes-for-icml-2027-2027@conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:ICML Volunteers: Closes · for ICML 2027
@@ -147,7 +133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-volunteers-vol-closes-for-ijcai-2027-2027@conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:IJCAI Volunteers: Closes · for IJCAI 2027
@@ -171,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:neurips-volunteers-vol-closes-for-neurips-2027-2027@conference-deadline
  s
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:NeurIPS Volunteers: Closes · for NeurIPS 2027
@@ -197,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-opens-for-aaai-28-2027@c
  onference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:AAAI Student Scholar & Volunteer Program: Opens · for AAAI-28
@@ -213,7 +199,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aaai-student-scholar-and-volunteer-program-vol-closes-for-aaai-28-2027@
  conference-deadlines
-DTSTAMP:20261127T022725Z
+DTSTAMP:20261203T011909Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:AAAI Student Scholar & Volunteer Program: Closes · for AAAI-28
