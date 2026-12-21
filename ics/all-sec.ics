@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ccs-2027-abs-cycle-1-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:CCS 2027: Cycle 1 · abstract / registration
@@ -32,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-paper-cycle-1-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:CCS 2027: Cycle 1 · paper deadline
@@ -56,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-abs-cycle-2-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:USENIX Security 2027: Cycle 2 · abstract / registration
@@ -80,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-paper-cycle-2-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:USENIX Security 2027: Cycle 2 · paper deadline
@@ -103,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2027-rev-cycle-2-round-1-reviews-out-rebuttal-2027@conferenc
  e-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:IEEE S&P 2027: Cycle 2 · round 1 reviews out (rebuttal)
@@ -115,17 +115,15 @@ URL:https://sp2027.ieee-security.org/cfpapers.html
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-abs-technical-papers-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
+DTSTAMP:20261221T131853Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
 SUMMARY:SOUPS 2027: Technical Papers · abstract / registration
-DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Denver\
+ , USA\, Aug 8–10\, 2027.\nhttps://www.usenix.org/node/327644
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conference/soups2027
+URL:https://www.usenix.org/node/327644
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -141,17 +139,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-paper-technical-papers-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
+DTSTAMP:20261221T131853Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
 SUMMARY:SOUPS 2027: Technical Papers · paper deadline
-DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Denver\
+ , USA\, Aug 8–10\, 2027.\nhttps://www.usenix.org/node/327644
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conference/soups2027
+URL:https://www.usenix.org/node/327644
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -166,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2027-rev-cycle-2-round-2-final-decisions-2027@conference-dea
  dlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:IEEE S&P 2027: Cycle 2 · round 2 final decisions
@@ -179,7 +175,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-rev-cycle-1-round-1-reviews-out-rebuttal-2027@conference-deadl
  ines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:CCS 2027: Cycle 1 · round 1 reviews out (rebuttal)
@@ -193,7 +189,7 @@ URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:IEEE S&P 2027: Posters
@@ -216,9 +212,22 @@ DESCRIPTION:1 day to go: IEEE S&P 2027: Posters
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:soups-2027-rev-papers-round-1-early-rejections-2027@conference-deadline
+ s
+DTSTAMP:20261221T131853Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:SOUPS 2027: Papers · round 1 early rejections
+DESCRIPTION:Expected review / decision date.\nConference: Denver\, USA\, Au
+ g 8–10\, 2027.\nhttps://www.usenix.org/node/327644
+TRANSP:TRANSPARENT
+LOCATION:Denver\, USA
+URL:https://www.usenix.org/node/327644
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-sandp-student-travel-grant-fund-closes-for-ieee-sandp-2027-2027@co
  nference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:IEEE S&P Student Travel Grant: Closes · for IEEE S&P 2027
@@ -245,7 +254,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-rev-cycle-2-round-1-reviews-out-rebuttal-2027@conf
  erence-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:USENIX Security 2027: Cycle 2 · round 1 reviews out (rebuttal)
@@ -257,7 +266,7 @@ URL:https://www.usenix.org/node/315301
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-rev-cycle-1-round-2-decisions-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:CCS 2027: Cycle 1 · round 2 decisions
@@ -271,7 +280,7 @@ URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-abs-cycle-2-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:CCS 2027: Cycle 2 · abstract / registration
@@ -295,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-paper-cycle-2-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:CCS 2027: Cycle 2 · paper deadline
@@ -320,7 +329,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-rev-cycle-2-round-2-final-decisions-2027@conferenc
  e-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:USENIX Security 2027: Cycle 2 · round 2 final decisions
@@ -331,22 +340,21 @@ LOCATION:Denver\, USA
 URL:https://www.usenix.org/node/315301
 END:VEVENT
 BEGIN:VEVENT
-UID:soups-2027-rev-papers-decisions-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
-SUMMARY:SOUPS 2027: Papers · decisions
-DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
-  date. Confirm on the official call.\nConference: Denver\, USA\, Aug 8–1
- 0\, 2027.\nhttps://www.usenix.org/conference/soups2027
+UID:soups-2027-rev-papers-round-2-author-notifications-2027@conference-dead
+ lines
+DTSTAMP:20261221T131853Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:SOUPS 2027: Papers · round 2 author notifications
+DESCRIPTION:Expected review / decision date.\nConference: Denver\, USA\, Au
+ g 8–10\, 2027.\nhttps://www.usenix.org/node/327644
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conference/soups2027
+URL:https://www.usenix.org/node/327644
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-abs-cycle-1-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:IEEE S&P 2028: Cycle 1 · abstract / registration
@@ -369,7 +377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-paper-cycle-1-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:IEEE S&P 2028: Cycle 1 · paper deadline
@@ -392,17 +400,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:SOUPS 2027: Posters
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
+  Aug 8–10\, 2027.\nhttps://www.usenix.org/node/327644
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conference/soups2027
+URL:https://www.usenix.org/node/327644
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -417,7 +425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-rev-cycle-2-round-1-reviews-out-rebuttal-2027@conference-deadl
  ines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:CCS 2027: Cycle 2 · round 1 reviews out (rebuttal)
@@ -432,7 +440,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-student-grant-fund-closes-for-usenix-security-2027-2027
  @conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:USENIX Security Student Grant: Closes · for USENIX Security 2027
@@ -457,7 +465,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:USENIX Security 2027: Posters
@@ -481,7 +489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-rev-cycle-2-round-2-decisions-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:CCS 2027: Cycle 2 · round 2 decisions
@@ -495,7 +503,7 @@ URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-poster-posters-both-cycles-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:CCS 2027: Posters (both cycles)
@@ -519,7 +527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2028-abs-cycle-1-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:USENIX Security 2028: Cycle 1 · abstract / registration
@@ -544,7 +552,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-rev-cycle-1-round-1-reviews-out-rebuttal-2027@conferenc
  e-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:IEEE S&P 2028: Cycle 1 · round 1 reviews out (rebuttal)
@@ -556,7 +564,7 @@ LOCATION:Montréal\, Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2028-paper-cycle-1-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:USENIX Security 2028: Cycle 1 · paper deadline
@@ -579,7 +587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-rev-cycle-1-round-2-final-decisions-2027@conference-dea
  dlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:IEEE S&P 2028: Cycle 1 · round 2 final decisions
@@ -592,7 +600,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ccs-student-travel-grant-fund-closes-for-ccs-2027-2027@conference-deadl
  ines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:CCS Student Travel Grant: Closes · for CCS 2027
@@ -617,7 +625,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2028-rev-cycle-1-round-1-reviews-out-rebuttal-2027@conf
  erence-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:USENIX Security 2028: Cycle 1 · round 1 reviews out (rebuttal)
@@ -629,7 +637,7 @@ LOCATION:Denver\, USA
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-abs-cycle-2-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:IEEE S&P 2028: Cycle 2 · abstract / registration
@@ -652,7 +660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sandp-2028-paper-cycle-2-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:IEEE S&P 2028: Cycle 2 · paper deadline
@@ -676,7 +684,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2028-rev-cycle-1-round-2-final-decisions-2027@conferenc
  e-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
 SUMMARY:USENIX Security 2028: Cycle 1 · round 2 final decisions

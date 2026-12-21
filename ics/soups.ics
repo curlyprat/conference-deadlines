@@ -8,17 +8,15 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:soups-2027-abs-technical-papers-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
+DTSTAMP:20261221T131853Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
 SUMMARY:SOUPS 2027: Technical Papers · abstract / registration
-DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Denver\
+ , USA\, Aug 8–10\, 2027.\nhttps://www.usenix.org/node/327644
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conference/soups2027
+URL:https://www.usenix.org/node/327644
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -34,17 +32,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-paper-technical-papers-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
+DTSTAMP:20261221T131853Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
 SUMMARY:SOUPS 2027: Technical Papers · paper deadline
-DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
- n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
+DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nConference: Denver\
+ , USA\, Aug 8–10\, 2027.\nhttps://www.usenix.org/node/327644
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conference/soups2027
+URL:https://www.usenix.org/node/327644
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -57,32 +53,44 @@ DESCRIPTION:1 day to go: SOUPS 2027: Technical Papers · paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:soups-2027-rev-papers-decisions-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
-SUMMARY:SOUPS 2027: Papers · decisions
-DESCRIPTION:Expected review / decision date.\nPlaceholder based on the 2026
-  date. Confirm on the official call.\nConference: Denver\, USA\, Aug 8–1
- 0\, 2027.\nhttps://www.usenix.org/conference/soups2027
+UID:soups-2027-rev-papers-round-1-early-rejections-2027@conference-deadline
+ s
+DTSTAMP:20261221T131853Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:SOUPS 2027: Papers · round 1 early rejections
+DESCRIPTION:Expected review / decision date.\nConference: Denver\, USA\, Au
+ g 8–10\, 2027.\nhttps://www.usenix.org/node/327644
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conference/soups2027
+URL:https://www.usenix.org/node/327644
+END:VEVENT
+BEGIN:VEVENT
+UID:soups-2027-rev-papers-round-2-author-notifications-2027@conference-dead
+ lines
+DTSTAMP:20261221T131853Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:SOUPS 2027: Papers · round 2 author notifications
+DESCRIPTION:Expected review / decision date.\nConference: Denver\, USA\, Au
+ g 8–10\, 2027.\nhttps://www.usenix.org/node/327644
+TRANSP:TRANSPARENT
+LOCATION:Denver\, USA
+URL:https://www.usenix.org/node/327644
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-poster-posters-2027@conference-deadlines
-DTSTAMP:20261203T011909Z
+DTSTAMP:20261221T131853Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:SOUPS 2027: Posters
 DESCRIPTION:Deadline 11:59 pm AoE (Anywhere on Earth).\nPlaceholder based o
  n the 2026 date. Confirm on the official call.\nConference: Denver\, USA\,
-  Aug 8–10\, 2027.\nhttps://www.usenix.org/conference/soups2027
+  Aug 8–10\, 2027.\nhttps://www.usenix.org/node/327644
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 LOCATION:Denver\, USA
-URL:https://www.usenix.org/conference/soups2027
+URL:https://www.usenix.org/node/327644
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
